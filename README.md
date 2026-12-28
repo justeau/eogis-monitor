@@ -6,6 +6,8 @@ A world monitor in a single HTML file. Conflicts, earthquakes, storms, energy, m
 
 ## Use it
 
+**[Try it online](https://justeau.github.io/eogis-monitor/)**, or keep it on your computer:
+
 1. **[Download EoGIS.html](https://github.com/justeau/eogis-monitor/releases/latest/download/EoGIS.html)** (about 4 MB, latest version).
 2. Double-click it.
 
@@ -27,7 +29,7 @@ There is nothing to install, no account and no key. An internet connection is ne
 
 ## Privacy
 
-There is no EoGIS server, tracking or analytics. Your settings and cached data stay in your browser. The page contacts the data services directly, so each of them sees your IP address, as with any website.
+There is no EoGIS server, tracking or analytics. The online version is a plain file hosted by GitHub Pages. Your settings and cached data stay in your browser. The page contacts the data services directly, so each of them sees your IP address, as with any website.
 
 ## Limits to know
 
@@ -38,6 +40,10 @@ There is no EoGIS server, tracking or analytics. Your settings and cached data s
 - Conflict events are written by Wikipedia editors.
 - No open feed covers flights or ships worldwide, so the page only links to sites that show them.
 - Free services can change or stop without notice.
+
+## See also
+
+[EoGIS France](https://github.com/justeau/eogis-monitor-france): France and its 35,000 municipalities, in French.
 
 ## Data and licences
 

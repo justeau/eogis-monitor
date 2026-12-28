@@ -3,3 +3,6 @@ EoGIS.html linguist-generated=true -diff
 src/vendor/** linguist-vendored=true
 *.png binary
 *.woff2 binary
+# Long lines, but written by hand: count them as source code
+src/*.js linguist-generated=false
+src/*.css linguist-generated=false
