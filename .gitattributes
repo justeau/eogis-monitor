@@ -1,0 +1,5 @@
+# Built or third-party files: left out of language statistics and diffs
+EoGIS.html linguist-generated=true -diff
+src/vendor/** linguist-vendored=true
+*.png binary
+*.woff2 binary
