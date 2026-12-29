@@ -11,7 +11,9 @@ A world monitor in a single HTML file. Conflicts, earthquakes, storms, energy, m
 1. **[Download EoGIS.html](https://github.com/justeau/eogis-monitor/releases/latest/download/EoGIS.html)** (about 4 MB, latest version).
 2. Double-click it.
 
-There is nothing to install, no account and no key. An internet connection is needed for live data; the last data received stays readable offline. Tested in Chrome and Firefox.
+**On a phone:** open the online version in Chrome, then choose *Add to Home screen* and *Install* in the menu. It then opens like an app, without the browser bar, and updates itself.
+
+There is nothing you have to install, no account and no key. An internet connection is needed for live data; the last data received stays readable offline. Tested in Chrome and Firefox.
 
 ## What it does
 
