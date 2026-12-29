@@ -56,5 +56,7 @@ The code is under the [MIT licence](LICENSE). **That licence does not cover the 
 The source is in `src/`. With Node.js installed, rebuild the single file with:
 
 ```bash
-node build.mjs
+npm run build
 ```
+
+[docs/GUIDE.md](docs/GUIDE.md) explains how the code is organised and how to add a source, a layer or a figure.
